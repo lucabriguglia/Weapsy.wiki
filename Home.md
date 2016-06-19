@@ -6,6 +6,9 @@ It's easy to subscribe to any events published by the Weapsy publisher.
 Weapsy can be extended with the creation of custom apps.
 An app can extend the default functionality with modules or pages.
 
+The only default app included at the moment is Text.
+The plan is to include soon Blog and Forum apps.
+
 **Technology**:
 
 * C#
