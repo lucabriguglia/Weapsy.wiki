@@ -1,6 +1,6 @@
 Weapsy is an ASP.NET Core CMS based on DDD and CQRS.
 
-Each write operation is represented by a command and after the operation is completed successfully one or more events are published by an internal dispatcher.
+Each writing operation is represented by a command. After the operation is completed successfully one or more events are published by an internal dispatcher.
 It's extremely easy to subscribe to any domain events. 
 
 UI => Command => CommandHandler => Events => EventHandlers
