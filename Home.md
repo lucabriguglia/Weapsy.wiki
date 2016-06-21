@@ -1,12 +1,11 @@
 Weapsy is a CMS Engine based on the CQRS pattern.
 
 Every command results in one or more events published through an internal dispatcher.
-It's easy to subscribe to any events published. 
+It's easy to subscribe to any published events. 
 
 Weapsy can be extended with custom apps.
 An app can extend the default functionalities with modules or pages.
-
-The only default app included at the moment is Text.
+The first included is a text app used to create html modules.
 The next one to be included is going to be a Blog app.
 
 **Technology**:
