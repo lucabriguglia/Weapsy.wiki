@@ -2,6 +2,7 @@
 
 - Users and Roles management
 - Custom menus (as a Module or as ViewComponent in Page Templates)
+- Page and module view permissions
 - Multilingual pages and menus
 - Text App
  - Version management
