@@ -10,6 +10,6 @@
  - Multilingual content
 - Theme selection at Site and Page levels
 - Template selection at Site, Page and Module levels
-- Apps uploading
-- Themes uploading
+- Apps upload
+- Themes upload
 - Display complete auditing (via Domain Events)
