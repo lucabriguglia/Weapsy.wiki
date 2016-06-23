@@ -31,7 +31,7 @@ This library contains all the basic classes to implement functionalities for Mvc
 **Weapsy.Reporting**
 
 The Reporting project has the view models and the facades used to display content in the UI.
-That means that we are not using any domain model or repositories to display the data.
+That means that we are not using any domain model to display the data.
 
 **Weapsy.Reporting.Data.Default**
 
