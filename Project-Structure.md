@@ -1,24 +1,31 @@
 (We are currently working on this topic)
 
-### Weapsy
+#### Weapsy
 ASP.NET Core Web Application (it will be renamed to Weapsy.Web)
 
-### Weapsy.DependencyConfigurator
+#### Weapsy.DependencyConfigurator
 
-### Weapsy.Core
+
+#### Weapsy.Core
 This library contains all the basic interfaces and shared classes.
 
-### Weapsy.Domain
+#### Weapsy.Domain
+The Domain project contains all the business logic.
 
+#### Weapsy.Domain.Data.SqlServer
+First data provider created, contains the implementations of domain repositories for SqlServer.
 
-### Weapsy.Domain.Data.SqlServer
+#### Weapsy.Domain.EventStore.SqlServer
+Same as above but used to store all the domain events.
 
-### Weapsy.Domain.EventStore.SqlServer
+#### Weapsy.Mvc
+This library contains all the basic classes to implement functionalities for Mvc. 
 
-### Weapsy.Mvc
+#### Weapsy.Reporting
+... 
 
-### Weapsy.Reporting
+#### Weapsy.Reporting.Data.Default
+...
 
-### Weapsy.Reporting.Data.Default
-
-### Weapsy.Services
+#### Weapsy.Services
+Infrastructure services like Mail, SMS etc.
