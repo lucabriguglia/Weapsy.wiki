@@ -41,8 +41,7 @@ This contains the default implementations of the reporting interfaces.
 
 In this way write and read operations are completely decoupled. This give us the opportunity to create the read model we prefer without worrying about our domain.
 
-The second implementation I would like to include in the project is an independent read model with denormalised data that
-we can achieve easily thanks to domain events. We can subscribe to any of those events and save our new data as required.    
+The second implementation I would like to include in to the project is read model with denormalised data. It can be created easily thanks to domain events. We can subscribe to any of those events and save our new data as required.    
 
 
 **Weapsy.Services**
