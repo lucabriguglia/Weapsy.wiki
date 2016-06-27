@@ -22,11 +22,11 @@ First data provider created, contains the implementations of domain repositories
 
 **Weapsy.Domain.EventStore.SqlServer**
 
-Same as above but used to store all the domain events.
+Same as above but used to store the domain events.
 
 **Weapsy.Mvc**
 
-This library contains all the basic classes to implement functionalities for Mvc. 
+This library contains all the basic classes used to implement functionalities for Mvc. 
 
 **Weapsy.Reporting**
 
