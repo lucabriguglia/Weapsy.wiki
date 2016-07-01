@@ -9,7 +9,8 @@
  - Auto save draft
  - Multilingual content
 - Theme selection at Site and Page levels
-- Template selection at Site, Page and Module levels
+- Page Template selection at Site and Page levels
+- Module Template selection at Site, Page and Module levels
 - Apps upload
 - Themes upload
 - Display complete auditing (via Domain Events)
