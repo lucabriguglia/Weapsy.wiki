@@ -5,6 +5,7 @@
 
 # Beta 2 (November 2016)
 
+- Extensions modularisation
 - Multilingual pages and menus
 - Text App
  - Version management
