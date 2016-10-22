@@ -1,4 +1,5 @@
 # Beta 1 (October 2016)
+**Released 22/10/2016**: [https://github.com/weapsy/Weapsy/releases/tag/Beta1](https://github.com/weapsy/Weapsy/releases/tag/Beta1)
 
 - Users and Roles management
 - Page and module view permissions
