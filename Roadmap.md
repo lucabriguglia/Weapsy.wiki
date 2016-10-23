@@ -25,3 +25,5 @@
 - Apps upload
 - Themes upload
 - Display complete auditing (via Domain Events)
+
+# RC 1 (February/March 2017)
