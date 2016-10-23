@@ -1,37 +1,55 @@
-(We are currently working on this topic)
+_(I'm currently working on this topic)_
 
 **Weapsy**
 
 ASP.NET Core Web Application (it will be renamed to Weapsy.Web)
 
+***
+
 **Weapsy.DependencyConfigurator**
 
 Contains an Autofac module used to register the services.
+
+***
 
 **Weapsy.Core**
 
 This library contains all the basic interfaces and shared classes.
 
+***
+
 **Weapsy.Domain**
 
 The Domain project contains all the business logic.
+
+[https://github.com/weapsy/Weapsy/wiki/Domain-Project](https://github.com/weapsy/Weapsy/wiki/Domain-Project)
+
+***
 
 **Weapsy.Domain.Data.SqlServer**
 
 First data provider created, contains the implementations of domain repositories for SqlServer.
 
+***
+
 **Weapsy.Domain.EventStore.SqlServer**
 
 Same as above but used to store the domain events.
+
+***
 
 **Weapsy.Mvc**
 
 This library contains all the basic classes used to implement functionalities for Mvc. 
 
+***
+
 **Weapsy.Reporting**
 
 The Reporting project has the view models and the facades used to display content in the UI.
 That means that we are not using any domain model to display the data.
+
+***
 
 **Weapsy.Reporting.Data.Default**
 
@@ -43,6 +61,7 @@ In this way write and read operations are completely decoupled. This give us the
 
 The second implementation I would like to include in to the project is read model with denormalised data. It can be created easily thanks to domain events. We can subscribe to any of those events and save our new data as required.    
 
+***
 
 **Weapsy.Services**
 
