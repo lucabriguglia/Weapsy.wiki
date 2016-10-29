@@ -26,4 +26,6 @@
 - Themes upload
 - Display complete auditing (via Domain Events)
 
-# RC 1 (February/March 2017)
+# RC 1 (Q1 2017)
+
+- Install wizard
