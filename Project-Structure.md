@@ -12,7 +12,7 @@ Contains an Autofac module used to register the services.
 
 ***
 
-**Weapsy.Core**
+**Weapsy.Infrastructure**
 
 This library contains all the basic interfaces and shared classes.
 
