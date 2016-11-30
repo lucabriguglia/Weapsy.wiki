@@ -6,22 +6,27 @@
 
 # Beta 2 (November 2016)
 
-- Extensions modularisation
 - Multilingual pages and menus
+
+# Beta 3 (December 2016)
+
+- Extensions modularisation
 - Text App
  - Version management
  - Auto save draft
  - Multilingual content
+- Support for multiple data providers
+ - SqlServer
+ - Sqlite
+ - MySql
+ - PostgreSql
 
-# Beta 3 (December 2016)
+# Beta 4 (January 2017)
 
 - Custom menus (as a Module or as ViewComponent in Page Templates)
 - Theme selection at Site and Page levels
 - Page Template selection at Site and Page levels
 - Module Template selection at Site, Page and Module levels
-
-# Beta 4 (January 2017)
-
 - Apps upload
 - Themes upload
 - Display complete auditing (via Domain Events)
