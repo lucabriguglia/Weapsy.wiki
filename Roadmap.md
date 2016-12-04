@@ -10,7 +10,7 @@
 
 # Beta 3 (December 2016)
 
-- Extensions modularisation
+- Modular Apps
 - Text App
  - Version management
  - Auto save draft
