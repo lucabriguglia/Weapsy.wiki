@@ -5,6 +5,7 @@
 - Page and module view permissions
 
 # Beta 2 (December 2016)
+**Released 04/12/2016**: [https://github.com/weapsy/Weapsy/releases/tag/Beta2](https://github.com/weapsy/Weapsy/releases/tag/Beta2)
 
 - Multilingual pages and menus
 
