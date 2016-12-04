@@ -4,11 +4,11 @@
 - Users and Roles management
 - Page and module view permissions
 
-# Beta 2 (November 2016)
+# Beta 2 (December 2016)
 
 - Multilingual pages and menus
 
-# Beta 3 (December 2016)
+# Beta 3 (January 2017)
 
 - Modular Apps
 - Text App
@@ -21,7 +21,7 @@
  - MySql
  - PostgreSql
 
-# Beta 4 (January 2017)
+# Beta 4 (February 2017)
 
 - Custom menus (as a Module or as ViewComponent in Page Templates)
 - Theme selection at Site and Page levels
