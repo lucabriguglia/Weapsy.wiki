@@ -34,4 +34,4 @@
 
 # RC 1 (Q1 2017)
 
-- Install wizard
+- Installation wizard
