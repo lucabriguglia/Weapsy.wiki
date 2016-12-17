@@ -7,11 +7,11 @@
 # Beta 2 (December 2016)
 **Released 04/12/2016**: [https://github.com/weapsy/Weapsy/releases/tag/Beta2](https://github.com/weapsy/Weapsy/releases/tag/Beta2)
 
+- Modular Apps
 - Multilingual pages and menus
 
 # Beta 3 (January 2017)
 
-- Modular Apps
 - Text App
  - Version management
  - Auto save draft
