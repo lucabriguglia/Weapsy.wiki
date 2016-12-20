@@ -35,3 +35,4 @@
 # RC 1 (Q1 2017)
 
 - Installation wizard
+- Better User Management
