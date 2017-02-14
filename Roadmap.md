@@ -9,30 +9,29 @@
 
 - Multilingual pages and menus
 
-# Beta 3 (January 2017)
+# Beta 3 (February 2017)
 
+- Replace facades with query handlers
 - Modular Apps
-- Text App
- - Version management
- - Auto save draft
- - Multilingual content
 - Support for multiple data providers
  - SqlServer
  - Sqlite
  - MySql
  - PostgreSql
 
-# Beta 4 (February 2017)
+# Beta 4 (March 2017)
 
+- Text App
+ - Version management
+ - Auto save draft
+ - Multilingual content
 - Custom menus (as a Module or as ViewComponent in Page Templates)
+
+# RC 1 (Q2 2017)
+
 - Theme selection at Site and Page levels
 - Page Template selection at Site and Page levels
 - Module Template selection at Site, Page and Module levels
-- Apps upload
-- Themes upload
 - Display complete auditing (via Domain Events)
-
-# RC 1 (Q1 2017)
-
 - Installation wizard
 - Better User Management
