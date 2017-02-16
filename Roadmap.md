@@ -35,3 +35,4 @@
 - Display complete auditing (via Domain Events)
 - Installation wizard
 - Better User Management
+- Better themes (front-end and back-end)
