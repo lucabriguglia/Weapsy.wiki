@@ -11,6 +11,8 @@
 
 # Beta 3 (March 2017)
 
+- User Management
+- More settings at site level
 - Replace facades with query handlers
 - Modular Apps
 - Support for multiple data providers
@@ -18,18 +20,19 @@
  - Sqlite
  - MySql
  - PostgreSql
-- Text App
- - Version management
- - Auto save draft
- - Multilingual content
 
 # RC 1 (Q2 2017)
 
-- Custom menus (as a Module or as ViewComponent in Page Templates)
 - Theme selection at Site and Page levels
 - Page Template selection at Site and Page levels
 - Module Template selection at Site, Page and Module levels
 - Display complete auditing (via Domain Events)
-- Installation wizard
-- Better User Management
 - Better themes (front-end and back-end)
+
+# RC 2 (Q3 2017)
+
+- Custom menus (as a Module or as ViewComponent in Page Templates)
+- Installation wizard
+- Text App
+ - Content version management
+ - Auto save draft
