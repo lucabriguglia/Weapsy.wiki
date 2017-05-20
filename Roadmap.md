@@ -10,6 +10,7 @@
 - Multilingual pages and menus
 
 # Beta 3 (May 2017)
+**Released 20/05/2017**: [https://github.com/weapsy/Weapsy/releases/tag/Beta3](https://github.com/weapsy/Weapsy/releases/tag/Beta3)
 
 - Upgrade to Visual Studio 2017
 - Replace facades with query handlers
