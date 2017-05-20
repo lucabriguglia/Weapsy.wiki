@@ -35,5 +35,5 @@
 - Custom menus (as a Module or as ViewComponent in Page Templates)
 - Installation wizard
 - Text App
- - Content version management
- - Auto save draft
+  - Content version management
+  - Auto save draft
