@@ -9,20 +9,21 @@
 
 - Multilingual pages and menus
 
-# Beta 3 (March 2017)
+# Beta 3 (May 2017)
 
-- User Management
-- More settings at site level
+- Upgrade to Visual Studio 2017
 - Replace facades with query handlers
 - Modular Apps
 - Support for multiple data providers
- - SqlServer
- - Sqlite
- - MySql
- - PostgreSql
+  - SqlServer
+  - Sqlite
+  - MySql
+  - PostgreSql
 
 # RC 1 (Q2 2017)
 
+- User Management
+- More settings at site level
 - Theme selection at Site and Page levels
 - Page Template selection at Site and Page levels
 - Module Template selection at Site, Page and Module levels
