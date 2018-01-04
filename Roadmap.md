@@ -21,18 +21,18 @@
   - MySql
   - PostgreSql
 
-# RC 1 (Q2 2017)
+# RC 1 (Q1 2018)
 
+- Upgrade to ASP.NET Core 2.0
+- Using Weapsy.Mediator
+- Startup.cs clean-up
 - User Management
 - More settings at site level
 - Theme selection at Site and Page levels
 - Page Template selection at Site and Page levels
 - Module Template selection at Site, Page and Module levels
 - Display complete auditing (via Domain Events)
-- Better themes (front-end and back-end)
-
-# RC 2 (Q3 2017)
-
+- New themes
 - Custom menus (as a Module or as ViewComponent in Page Templates)
 - Installation wizard
 - Text App
