@@ -24,7 +24,7 @@
 # RC 1 (Q1 2018)
 
 - Upgrade to ASP.NET Core 2.0
-- Using Weapsy.Mediator
+- Add Weapsy.CQRS
 - Startup.cs clean-up
 - User Management
 - More settings at site level
