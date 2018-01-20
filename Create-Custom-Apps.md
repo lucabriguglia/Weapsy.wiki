@@ -1,1 +1,1 @@
-(We are currently working on this topic)
+(I'm currently working on this topic)
