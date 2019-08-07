@@ -1,4 +1,4 @@
-# WEAPSY WILL BE ALMOST COMPLETELY REFACTORED (no timeline yet)
+# WEAPSY WILL BE COMPLETELY REFACTORED (no timeline yet)
 
 ## Beta 1
 **Released 22/10/2016**: [https://github.com/weapsy/Weapsy/releases/tag/Beta1](https://github.com/weapsy/Weapsy/releases/tag/Beta1)
