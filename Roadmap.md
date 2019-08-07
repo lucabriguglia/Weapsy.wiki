@@ -1,15 +1,17 @@
-# Beta 1 (October 2016)
+# WEAPSY WILL BE ALMOST COMPLETELY REFACTORED (no timeline yet)
+
+## Beta 1
 **Released 22/10/2016**: [https://github.com/weapsy/Weapsy/releases/tag/Beta1](https://github.com/weapsy/Weapsy/releases/tag/Beta1)
 
 - Users and Roles management
 - Page and module view permissions
 
-# Beta 2 (December 2016)
+## Beta 2
 **Released 04/12/2016**: [https://github.com/weapsy/Weapsy/releases/tag/Beta2](https://github.com/weapsy/Weapsy/releases/tag/Beta2)
 
 - Multilingual pages and menus
 
-# Beta 3 (May 2017)
+## Beta 3
 **Released 20/05/2017**: [https://github.com/weapsy/Weapsy/releases/tag/Beta3](https://github.com/weapsy/Weapsy/releases/tag/Beta3)
 
 - Upgrade to Visual Studio 2017
@@ -21,7 +23,7 @@
   - MySql
   - PostgreSql
 
-# RC 1 (Q1 2018)
+## RC 1 (???)
 
 - Upgrade to ASP.NET Core 2.0
 - Add Weapsy.CQRS
